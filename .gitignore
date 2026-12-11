@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+.eggs/
+.venv/
+venv/
+
+# Environment & IDE
+.env
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Runtime data, checkpoints, and outputs
+work/
+outputs/
+logs/
+*.mp4
+*.avi
+*.mov
+*.h5
+*.hdf5
+data_preprocessing_toolkit/GVHMR/inputs/checkpoints/*
+!data_preprocessing_toolkit/GVHMR/inputs/checkpoints/.gitkeep
+data_preprocessing_toolkit/HoloMotion/thirdparties/GMR/assets/body_models/*
+!data_preprocessing_toolkit/HoloMotion/thirdparties/GMR/assets/body_models/.gitkeep

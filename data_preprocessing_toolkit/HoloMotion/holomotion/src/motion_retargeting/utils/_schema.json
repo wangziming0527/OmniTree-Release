@@ -1,0 +1,46 @@
+{
+  "schema": {
+    "root_trans_offset": {
+      "shape": [
+        682,
+        3
+      ],
+      "dtype": "float64"
+    },
+    "pose_aa": {
+      "shape": [
+        682,
+        27,
+        3
+      ],
+      "dtype": "float32"
+    },
+    "dof": {
+      "shape": [
+        682,
+        23
+      ],
+      "dtype": "float32"
+    },
+    "root_rot": {
+      "shape": [
+        682,
+        4
+      ],
+      "dtype": "float64"
+    },
+    "smpl_joints": {
+      "shape": [
+        682,
+        24,
+        3
+      ],
+      "dtype": "float32"
+    },
+    "fps": {
+      "shape": [],
+      "dtype": "int64"
+    }
+  },
+  "sample_top_key": "sample_motion_clip_001"
+}

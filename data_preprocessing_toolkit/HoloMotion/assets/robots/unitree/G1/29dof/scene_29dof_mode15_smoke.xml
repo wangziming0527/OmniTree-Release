@@ -1,0 +1,12 @@
+<mujoco model="g1_29dof_mode15 scene smoke">
+  <include file="g1_29dof_mode_15.xml" />
+  <statistic center="0.0 0.0 1.0" extent="0.8" />
+  <visual>
+    <headlight diffuse="0.75 0.75 0.75" ambient="0.18 0.18 0.18" specular="0.95 0.95 0.95" />
+    <rgba haze="0.15 0.25 0.35 1" />
+    <global azimuth="-140" elevation="-20" offwidth="2080" offheight="1170" />
+  </visual>
+  <worldbody>
+    <light diffuse="0.65 0.65 0.65" pos="-3 -3 5" dir="3 3 -5" castshadow="true" />
+  </worldbody>
+</mujoco>
