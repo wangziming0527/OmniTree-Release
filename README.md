@@ -5,10 +5,10 @@
 </div>
 
 <p align="center">
-  <img src="./assets/framework.png" width="100%" alt="OmniTree Framework Overview" />
+  <img src="./assets/teaser.png" width="85%" alt="OmniTree Overview" />
 </p>
 
-**OmniTree** is a conflict-driven teacher-student framework for unified humanoid motion tracking across large-scale, heterogeneous motion repertoires. Jointly optimizing a single policy on diverse motions often induces *cross-motion optimization conflicts*, driving the policy toward compromised solutions where challenging motions remain underfit despite being individually learnable. OmniTree resolves this bottleneck by introducing a low-budget conflict probe to estimate pairwise optimization interference, recursively growing a Conflict-Driven Expert Tree that partitions conflicting motions into optimization-compatible branches, and transferring the resulting expert hierarchy into a single deployable policy through root-to-leaf curriculum distillation and residual reinforcement learning. Validated on the Unitree G1 humanoid across over 20,000 general and challenging motion clips as well as real-world deployment, OmniTree achieves near-complete teacher coverage and substantial improvements on both seen and unseen challenging motions.
+**OmniTree** is a conflict-driven teacher-student framework for unified humanoid motion tracking across large-scale, heterogeneous motion repertoires. Jointly optimizing a single policy on diverse motions often induces *cross-motion optimization conflicts*, driving the policy toward compromised solutions where challenging motions remain underfit despite being individually learnable. OmniTree resolves this bottleneck by introducing a low-budget conflict probe to estimate pairwise optimization interference, recursively growing a Conflict-Driven Expert Tree that partitions conflicting motions into optimization-compatible branches, and transferring the resulting expert hierarchy into a single deployable policy.
 
 # News 🚩
 
@@ -19,6 +19,11 @@
 # TODOs
 
 - [x] Release data preprocessing pipeline
+- [ ] Release MLP teacher training code
+- [ ] Release conflict probe code
+- [ ] Release Conflict-Driven Expert Tree construction code
+- [ ] Release Transformer student training code
+- [ ] Release real-world deployment code
 
 # Data Preprocessing Pipeline
 
